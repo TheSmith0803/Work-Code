@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Fiducials xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <MasterSet>0</MasterSet>
+  <LateralResolution>6.3552960800667221E-05</LateralResolution>
+  <WorkingSets>
+    <WorkingSet>
+      <Shapes>
+        <Shape Type="CrosshairFiducial" Text="" Rotation="0" GroupGuid="0" Visible="true" X0="316.23076923076923" Y0="501.29370629370629" Width="16" Height="16">
+          <InnerCirclePercentage>0</InnerCirclePercentage>
+        </Shape>
+        <Shape Type="CrosshairFiducial" Text="" Rotation="0" GroupGuid="0" Visible="true" X0="874.47333333333336" Y0="2349.06" Width="16" Height="16">
+          <InnerCirclePercentage>0</InnerCirclePercentage>
+        </Shape>
+        <Shape Type="CrosshairFiducial" Text="" Rotation="0" GroupGuid="0" Visible="true" X0="2166.840579710145" Y0="1956.6521739130435" Width="16" Height="16">
+          <InnerCirclePercentage>0</InnerCirclePercentage>
+        </Shape>
+      </Shapes>
+    </WorkingSet>
+  </WorkingSets>
+</Fiducials>
