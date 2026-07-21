@@ -1,0 +1,23 @@
+{
+    "debug_profiles": ["ESMITH-LT1", "CTMID-C9399Y3"],
+
+    "production": {
+        "csv_backup_loc": "\\\\ct-mid-fs09\\Optics\\OPT_SHOP\\backup",
+        "inst_sn": "prod",
+        "csv_locations": [
+            "\\\\ct-mid-fs09\\optics\\OPT_SHOP\\Metrology\\data_csv\\{CURRENT_YEAR}",
+            "\\\\ct-mid-fs09\\optics\\OPT_SHOP\\Metrology\\data_csv\\{CURRENT_YEAR}\\individual",
+            "C:\\ProgramData\\Metrology\\{CURRENT_YEAR}"
+        ]
+    },
+
+    "dev": {
+        "csv_backup_loc": "C:\\backup_loc",
+        "inst_sn": "12341",
+        "csv_locations": [
+            "C:\\Metrology\\data_csv\\{CURRENT_YEAR}",
+            "C:\\Metrology\\data_csv\\{CURRENT_YEAR}\\individual",
+            "C:\\Metrology\\local_csv\\{CURRENT_YEAR}"
+        ]
+    }
+}
